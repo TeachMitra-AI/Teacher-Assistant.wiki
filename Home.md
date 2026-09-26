@@ -2,8 +2,6 @@
 
 An AI coaching and classroom-management platform for teachers. Teachers ask pedagogy questions (answered by Google Gemini), generate quizzes, worksheets and lesson plans, keep a personal resource library, and — behind feature flags — manage classes, student attendance, fees and their own attendance.
 
-> **Source of truth.** This wiki was written from the code and configuration at commit `82b5cdd` (branch `feat/homepage-product-tour`, 2026-09-26), not from the README. Where the README or an older document in `docs/` disagrees with the code, this wiki follows the code and says so. Anything that could not be verified from the repository is marked **[unverified]**.
-
 ## The three workspaces
 
 There is **no root `package.json`**. Always `cd` into a workspace before running `npm`.
