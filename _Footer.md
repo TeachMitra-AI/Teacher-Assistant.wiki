@@ -1,0 +1,1 @@
+Written from the source code at commit `82b5cdd` (branch `feat/homepage-product-tour`, 2026-09-26). The code is the source of truth. Items marked **[unverified]** could not be confirmed from the repository. Historical plans in `docs/` are design history, not current reference.
